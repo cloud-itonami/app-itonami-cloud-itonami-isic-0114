@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-011-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic0114",
+  "ontologySha256": "69a41096904979cb76c86fca18db256d310a9204676ba676309e0eaa9cdc37e4",
+  "ontologyMetadataSha256": "d93e696c1c032f6ca49565b53a74fdd7180e729011f3453e551d4277af5c1b0a",
+  "sdkTreeSha256": "fcfc88a8194c2c3d246575fd08a1f7334f871fb3a657f21b6e400b6cb51b9e08",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b955ffe64a5273bc3194990adb213bcdc97c3f7816abd6ec8ca0b3379a27876f"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "53dff313a352d43d22d04c27a197237bd1899184ebee75acd6e20440d8c440e9"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "6c7c9b0aa5d45521b89af9fe9f640727bfda621ab0fe01504942f6a5e0cfc3e3"
+    },
+    {
+      "path": "sdk/ontology/actions/appendAuditEntry.ts",
+      "sha256": "9c6c532340f546be7e7844ab810c9c052d2b0785d4a976eadf23fd96bfdcd9d4"
+    },
+    {
+      "path": "sdk/ontology/actions/approveFieldOperation.ts",
+      "sha256": "b5c8b60d2c7a34bbad277581f9f3e364d2f3c33b0771feed7db7023aa1fb6e27"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateRatoonCycle.ts",
+      "sha256": "781c05fe1b4eeb8e3ebc769393a403283ae3f4d04ac1134682d662cd5eeed35a"
+    },
+    {
+      "path": "sdk/ontology/actions/logYieldRecord.ts",
+      "sha256": "69933606994b758dc5c714228e6baa31176589ddb70062c6afca1f3c9b7f9d10"
+    },
+    {
+      "path": "sdk/ontology/actions/registerCaneField.ts",
+      "sha256": "29f09e2c790043e9f6ad4d4b38cf987e87723b1b7a6d8f31adf69dcae5156096"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleFieldOperation.ts",
+      "sha256": "351ad26b0b0e6c20a4e68d55bde5d880a6932533c13130c7744778425c511398"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "74e10b3fd6bd7681a2aa5fee9f7726ad6f27e77825002c78094ac78e74c1e044"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "769d505c219f3e1f5f25398f5195842e271f8e496963f4b71feb33aa842e105e"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "c6223090fb92eb005b6fe3d017d797e179c73d2146ca579da2d1b5693eafd18e"
+    },
+    {
+      "path": "sdk/ontology/objects/CaneField.ts",
+      "sha256": "6d305be94d2c94c98a47724505f017dc2b199d9b7c47ad4d20426ea2cc94120d"
+    },
+    {
+      "path": "sdk/ontology/objects/FieldOperation.ts",
+      "sha256": "f6d57e6ad4aa565d3f3be19377d5f9ff213276ed726106cb12d62af518dc30ac"
+    },
+    {
+      "path": "sdk/ontology/objects/RatoonCycle.ts",
+      "sha256": "c3f6a738a2e7454542ace95dbf2b8bbda1ded27b68644cabcd0a6d710dd8623e"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyProcurement.ts",
+      "sha256": "f89610260ec41b635ce326441c3945ded94981678a6af78cda964fb960878ee7"
+    },
+    {
+      "path": "sdk/ontology/objects/YieldRecord.ts",
+      "sha256": "e0449ec0decf07ce7f11fb34ec34879db9941850b5aec9b7bfdab9a7b6a23a6d"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
