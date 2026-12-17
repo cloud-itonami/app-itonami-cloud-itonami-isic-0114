@@ -1,23 +1,16 @@
-export {
-  appendAuditEntry,
-  approveFieldOperation,
-  initiateRatoonCycle,
-  logYieldRecord,
-  registerCaneField,
-  scheduleFieldOperation,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  AuditLedgerEntry,
-  CaneField,
-  FieldOperation,
-  RatoonCycle,
-  SupplyProcurement,
-  YieldRecord,
+  RepositoryAnchor,
+  Isic0114ConceptNode,
+  Isic0114CrosswalkEdge,
+  Isic0114Receipt,
+  Isic0114SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';

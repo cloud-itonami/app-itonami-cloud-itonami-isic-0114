@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { RatoonCycle } from './RatoonCycle.js';
+import type { Isic0114SchemeEntry } from './Isic0114SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,32 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace YieldRecord {
+export namespace Isic0114Receipt {
   export type PropertyKeys =
-    | 'brixPercent'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'harvestDate'
-    | 'qualityGrade'
-    | 'tonnage'
-    | 'tonsPerHectare'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly sourceCycle: $SingleLinkAccessor<RatoonCycle>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic0114SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'BrixPercent'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly brixPercent: $PropType['double'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -56,12 +58,6 @@ export namespace YieldRecord {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -74,27 +70,39 @@ export namespace YieldRecord {
     /**
      *   property status: active
      *
-     *   display name: 'HarvestDate'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly harvestDate: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'QualityGrade'
+     *   display name: 'ReceiptId'
      */
-    readonly qualityGrade: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'Tonnage'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly tonnage: $PropType['double'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'TonsPerHectare'
+     *   display name: 'RootCid'
      */
-    readonly tonsPerHectare: $PropType['double'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace YieldRecord {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<YieldRecord, YieldRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic0114Receipt, Isic0114Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof YieldRecord.Props = keyof YieldRecord.Props,
-  > = $Osdk.Instance<YieldRecord, OPTIONS, K>;
+    K extends keyof Isic0114Receipt.Props = keyof Isic0114Receipt.Props,
+  > = $Osdk.Instance<Isic0114Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof YieldRecord.Props = keyof YieldRecord.Props,
+    K extends keyof Isic0114Receipt.Props = keyof Isic0114Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface YieldRecord extends $ObjectTypeDefinition {
+export interface Isic0114Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'YieldRecord';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic0114Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: YieldRecord.ObjectSet;
-    props: YieldRecord.Props;
-    linksType: YieldRecord.Links;
-    strictProps: YieldRecord.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'YieldRecord';
-    description: 'Logged yield data for a completed harvest including tonnage, brix percentage, and quality metrics.';
-    displayName: 'Yield Record';
+    objectSet: Isic0114Receipt.ObjectSet;
+    props: Isic0114Receipt.Props;
+    linksType: Isic0114Receipt.Links;
+    strictProps: Isic0114Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic0114Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-0114.';
+    displayName: 'ISIC-0114 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,24 +160,24 @@ export interface YieldRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      sourceCycle: $ObjectMetadata.Link<RatoonCycle, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic0114SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'BrixPercent'
+       *   display name: 'CanonicalTargetId'
        */
-      brixPercent: $PropertyDef<'double', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -179,12 +193,6 @@ export interface YieldRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -197,27 +205,39 @@ export interface YieldRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'HarvestDate'
+       *   display name: 'OntologyVerificationState'
        */
-      harvestDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'QualityGrade'
+       *   display name: 'ReceiptId'
        */
-      qualityGrade: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Tonnage'
+       *   display name: 'RepositoryAnchorId'
        */
-      tonnage: $PropertyDef<'double', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'TonsPerHectare'
+       *   display name: 'RootCid'
        */
-      tonsPerHectare: $PropertyDef<'double', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface YieldRecord extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.YieldRecord';
+    rid: 'ri.Isic0114Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const YieldRecord = {
+export const Isic0114Receipt = {
   type: 'object',
-  apiName: 'YieldRecord',
+  apiName: 'Isic0114Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.YieldRecord',
+    rid: 'ri.Isic0114Receipt',
   },
-} satisfies YieldRecord & { internalDoNotUseMetadata: { rid: string } } as YieldRecord;
+} satisfies Isic0114Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic0114Receipt;
